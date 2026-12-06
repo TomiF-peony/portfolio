@@ -291,6 +291,43 @@ header {
     text-decoration: underline;
 }
 
+.work-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.work-links a {
+    display: inline-block;
+    padding: 6px 9px;
+    border: 1px solid var(--lav);
+    border-radius: 5px;
+    background: var(--pale);
+    color: var(--ink);
+    font-weight: 600;
+}
+
+.work-links a:hover,
+.work-links a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.work-links a:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+
+.work-link-secondary {
+    padding-inline-start: 8px;
+    border-inline-start: 1px solid var(--lav);
+}
+
+.work-link-secondary a {
+    background: var(--white);
+}
+
 .works-message {
     margin-top: 48px;
     padding: 28px;
