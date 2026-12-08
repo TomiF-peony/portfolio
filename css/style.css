@@ -150,7 +150,7 @@ header {
 }
 
 .tag-tech {
-  color: var(--text);
+  color: var(--ink);
   background: #f3f2f5;
 }
 
@@ -270,7 +270,7 @@ header {
 
 .skill-table td:first-child {
   font-weight: 500;
-  color: var(--text);
+  color: var(--ink);
 }
 
 .skill-table td:not(:first-child) {
@@ -304,7 +304,7 @@ header {
 }
 
 .work-detail-title {
-  color: var(--text-sub);
+  color: var(--muted);
   font-weight: 600;
   letter-spacing: 0.1em;
   text-decoration: underline;
@@ -350,7 +350,7 @@ header {
 .works-message {
   margin-top: 48px;
   padding: 28px;
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--lav);
   background: #faf9fc;
 }
 
@@ -368,6 +368,25 @@ header {
 }
 
 /* スマホ用設定 */
+@media screen and (max-width: 480px) {
+  .head {
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    padding-block: 8px;
+  }
+
+  .head h3 {
+    margin: 0;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 4px;
+  }
+}
+
 @media screen and (max-width: 640px) {
   .work-grid {
     grid-template-columns: 1fr;
