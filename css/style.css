@@ -107,6 +107,44 @@ header {
   color: var(--lav);
 }
 
+/* フッター */
+.site-footer {
+  width: min(900px, calc(100% - 48px));
+  margin: auto;
+  padding: 24px 0;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible,
+.privacy-policy a:hover,
+.privacy-policy a:focus-visible {
+  color: var(--lav);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.privacy-policy h3 {
+  margin: 32px 0 8px;
+  font-size: 18px;
+}
+
+.privacy-policy p {
+  margin: 0 0 16px;
+}
+
+.privacy-policy .policy-meta {
+  margin-top: 40px;
+}
+
+.privacy-policy .back-link {
+  display: inline-block;
+  margin-top: 24px;
+  color: var(--muted);
+}
+
 /* 共通クラス定義 */
 .card {
   background: var(--white);
