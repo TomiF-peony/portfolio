@@ -205,6 +205,12 @@ header {
 .rounded-img {
   border: 1px solid var(--line);
   border-radius: 5px;
+  width: 110%;
+  height: auto;
+}
+
+.border-img {
+  border: 1px solid var(--line);
 }
 
 /* about */
